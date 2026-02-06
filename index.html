@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Simple Video Site</title>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">Qais</div>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#home" class="nav-link" aria-current="page">Home</a>
+      <a href="#about" class="nav-link">About</a>
+      <a href="#videos" class="nav-link">Videos</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="site-main" id="home">
+    <section class="hero">
+      <h1>Welcome to MyVideoSite</h1>
+      <p class="lead">A small page demonstrating a video player using only HTML and CSS .</p>
+    </section>
+
+    <section class="video-section" id="videos">
+      <h2>Featured Video</h2>
+
+  
+      <figure class="video-card">
+        <video
+          controls
+          preload="metadata"
+          poster="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower-poster.png"
+          width="960"
+          height="540"
+        >
+          <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+          Your browser does not support HTML5 video.
+        </video>
+        <figcaption>Sample video — use the native controls to play, pause, adjust volume, and fullscreen.</figcaption>
+      </figure>
+    </section>
+
+    <section id="about" class="about">
+      <h2>About</h2>
+      <p>This demo shows a simple responsive layout with a navigation bar and an HTML5 video element that uses native browser controls only (no JavaScript required).</p>
+    </section>
+
+    <section id="contact" class="contact">
+      <h2>Contact</h2>
+      <p>For questions, replace the placeholder links with real pages or mailto links.</p>
+      <p>Email: <a href="mailto:hello@example.com">hello@example.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year">2026</span> <h1>Qadeer Qais . <h3>website with video controls</h3></h1></small>
+  </footer>
+</body>
+</html>
